@@ -1,5 +1,5 @@
-from .fit import *
-from .dashboard import *
+from .fit import XijaFit, XijaParamGui
+from .dashboard import run_model, make_dashboard, find_anomaly_ind
 
 __version__ = '1.0'
 
